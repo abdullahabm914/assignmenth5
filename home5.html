@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fluid Greeting Card</title>
+
+<style>
+
+/* Base Reset */
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #f6d365, #fda085);
+    font-family: Arial, sans-serif;
+}
+
+/* Greeting Card */
+.card{
+    width: 50%;
+    max-width: 60rem;
+    background: white;
+    padding: 3rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 1rem 2rem rgba(0,0,0,0.15);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+/* Text Styling */
+.card h1{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.card p{
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* Mobile View */
+@media (max-width: 48rem){
+    .card{
+        width: 90%;
+        padding: 2rem;
+    }
+
+    .card h1{
+        font-size: 1.6rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>✨ Happy Birthday Abdullah! ✨</h1>
+    <p>
+        Wishing you success, happiness, and clean air in Lahore 😄  
+        May your code always compile and your designs always flow like water.
+    </p>
+</div>
+
+</body>
+</html>
